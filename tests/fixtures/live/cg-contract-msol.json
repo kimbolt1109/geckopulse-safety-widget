@@ -1,0 +1,75 @@
+{
+  "id": "msol",
+  "symbol": "msol",
+  "name": "Marinade Staked SOL",
+  "web_slug": "marinade-staked-sol",
+  "asset_platform_id": "solana",
+  "market_cap_rank": null,
+  "last_updated": "2026-12-05T13:40:50.000Z",
+  "platforms": {
+    "solana": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 9,
+      "contract_address": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 76.86,
+      "eur": 70.98,
+      "btc": 0.00181713
+    },
+    "total_value_locked": null,
+    "mcap_to_tvl_ratio": null,
+    "fdv_to_tvl_ratio": null,
+    "roi": null,
+    "market_cap": {
+      "usd": 118761447,
+      "eur": 109679997,
+      "btc": 2808
+    },
+    "market_cap_rank": null,
+    "outstanding_token_value_usd": null,
+    "market_cap_rank_with_rehypothecated": 276,
+    "fully_diluted_valuation": {
+      "usd": 118761447,
+      "eur": 109679997,
+      "btc": 2808
+    },
+    "market_cap_fdv_ratio": 1,
+    "total_volume": {
+      "usd": 10858179,
+      "eur": 10027876,
+      "btc": 256.711
+    },
+    "high_24h": {
+      "usd": 94.02,
+      "eur": 86.83,
+      "btc": 0.00186531
+    },
+    "low_24h": {
+      "usd": 76.28,
+      "eur": 70.44,
+      "btc": 0.00161069
+    },
+    "price_change_24h": -17.329505233480916,
+    "price_change_percentage_24h": -18.39942,
+    "price_change_percentage_7d": -23.66935,
+    "price_change_percentage_14d": -21.48036,
+    "price_change_percentage_30d": -42.98864,
+    "price_change_percentage_60d": -54.64735,
+    "price_change_percentage_200d": -22.59754,
+    "price_change_percentage_1y": -58.14673,
+    "market_cap_change_24h": -27735424.93183686,
+    "market_cap_change_percentage_24h": -18.93243,
+    "total_supply": 1545255.0,
+    "max_supply": null,
+    "max_supply_infinite": true,
+    "circulating_supply": 1545255.0,
+    "outstanding_supply": null,
+    "last_updated": "2026-12-05T13:40:50.000Z"
+  }
+}

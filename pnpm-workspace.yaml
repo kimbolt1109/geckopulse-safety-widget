@@ -1,0 +1,14 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+# jsdom pulls parse5 through its HTML parser; pin the 7.2.x line it is tested against.
+# pnpm 11 reads overrides here rather than from the "pnpm" field in package.json.
+overrides:
+  parse5: 7.2.1
+
+# Native/postinstall builds we allow pnpm to run.
+allowBuilds:
+  esbuild: true
+  bufferutil: false
+  utf-8-validate: false

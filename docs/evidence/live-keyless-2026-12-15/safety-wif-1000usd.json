@@ -1,0 +1,57 @@
+{
+  "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "symbol": "WIF",
+  "name": "dogwifhat",
+  "grade": "SAFE",
+  "score": 100,
+  "headline": "Structure holds up at this trade size. Still verify the mint yourself.",
+  "signals": [
+    {
+      "code": "HOLDER_DATA_UNAVAILABLE",
+      "severity": "INFO",
+      "title": "Holder concentration unavailable",
+      "detail": "No holder distribution came back for this mint, so treat it as unknown.",
+      "penalty": 0
+    }
+  ],
+  "swapImpact": {
+    "tradeUsd": 1000,
+    "liquidityUsd": 2184022,
+    "estimatedSlippageBps": 2,
+    "tradeToLiquidityPct": 0.05,
+    "depth": "DEEP"
+  },
+  "fdvToMarketCapRatio": 1,
+  "top10HolderPct": null,
+  "tradeUsd": 1000,
+  "market": {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "symbol": "WIF",
+    "name": "dogwifhat",
+    "priceUsd": 0.102599,
+    "marketCapUsd": 102475938,
+    "fullyDilutedValuationUsd": 102475938,
+    "volume24hUsd": 29668026,
+    "liquidityUsd": 2184022,
+    "priceChange24hPct": -9.98537,
+    "observedAt": "2026-12-15T08:47:16.974Z",
+    "liquiditySource": "pool-reserves",
+    "dataSource": "coingecko"
+  },
+  "spl": {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "tokenProgram": "spl-token",
+    "decimals": 6,
+    "supplyRaw": "998836215252128",
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "permanentDelegate": null,
+    "transferFeeConfig": null,
+    "extensions": [],
+    "top10HolderPct": null,
+    "inspectedAt": "2026-12-15T08:47:19.942Z"
+  },
+  "observedAt": "2026-12-15T08:47:16.974Z",
+  "attribution": "Data by CoinGecko",
+  "attributionUrl": "https://www.coingecko.com"
+}

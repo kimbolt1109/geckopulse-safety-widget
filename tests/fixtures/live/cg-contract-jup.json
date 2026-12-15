@@ -1,0 +1,74 @@
+{
+  "id": "jupiter-exchange-solana",
+  "symbol": "jup",
+  "name": "Jupiter",
+  "web_slug": "jupiter",
+  "asset_platform_id": "solana",
+  "market_cap_rank": 81,
+  "last_updated": "2026-12-05T13:40:50.000Z",
+  "platforms": {
+    "solana": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 6,
+      "contract_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 0.175143,
+      "eur": 0.16175,
+      "btc": 4.19e-6
+    },
+    "mcap_to_tvl_ratio": 0.34,
+    "fdv_to_tvl_ratio": 0.71,
+    "roi": null,
+    "market_cap": {
+      "usd": 581363958,
+      "eur": 536908219,
+      "btc": 13910
+    },
+    "market_cap_rank": 81,
+    "outstanding_token_value_usd": 1432750074.4137747,
+    "market_cap_rank_with_rehypothecated": 107,
+    "fully_diluted_valuation": {
+      "usd": 1201740486,
+      "eur": 1109845795,
+      "btc": 28753
+    },
+    "market_cap_fdv_ratio": 0.48,
+    "total_volume": {
+      "usd": 61739389,
+      "eur": 57018301,
+      "btc": 1477
+    },
+    "high_24h": {
+      "usd": 0.230005,
+      "eur": 0.212417,
+      "btc": 4.56e-6
+    },
+    "low_24h": {
+      "usd": 0.171022,
+      "eur": 0.157944,
+      "btc": 4.02e-6
+    },
+    "price_change_24h": -0.05253913795427889,
+    "price_change_percentage_24h": -23.07566,
+    "price_change_percentage_7d": -27.31812,
+    "price_change_percentage_14d": -17.96248,
+    "price_change_percentage_30d": -31.85961,
+    "price_change_percentage_60d": -49.13354,
+    "price_change_percentage_200d": -10.88734,
+    "price_change_percentage_1y": -27.58809,
+    "market_cap_change_24h": -174396796.54958045,
+    "market_cap_change_percentage_24h": -23.07566,
+    "total_supply": 6861485485.575894,
+    "max_supply": 10000000000.0,
+    "max_supply_infinite": false,
+    "circulating_supply": 3319369204.37,
+    "outstanding_supply": 3828785485.575055,
+    "last_updated": "2026-12-05T13:40:50.000Z"
+  }
+}

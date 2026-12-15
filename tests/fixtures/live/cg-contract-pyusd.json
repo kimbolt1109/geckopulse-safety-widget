@@ -1,0 +1,75 @@
+{
+  "id": "paypal-usd",
+  "symbol": "pyusd",
+  "name": "PayPal USD",
+  "web_slug": "paypal-usd",
+  "asset_platform_id": "ethereum",
+  "market_cap_rank": 31,
+  "last_updated": "2026-12-05T13:40:50.000Z",
+  "platforms": {
+    "solana": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 6,
+      "contract_address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 1.0,
+      "eur": 0.923602,
+      "btc": 2.392e-5
+    },
+    "total_value_locked": null,
+    "mcap_to_tvl_ratio": null,
+    "fdv_to_tvl_ratio": null,
+    "roi": null,
+    "market_cap": {
+      "usd": 2316220071,
+      "eur": 2139103355,
+      "btc": 55411
+    },
+    "market_cap_rank": 31,
+    "outstanding_token_value_usd": null,
+    "market_cap_rank_with_rehypothecated": 43,
+    "fully_diluted_valuation": {
+      "usd": 2316220071,
+      "eur": 2139103355,
+      "btc": 55411
+    },
+    "market_cap_fdv_ratio": 1,
+    "total_volume": {
+      "usd": 233569009,
+      "eur": 215708454,
+      "btc": 5588
+    },
+    "high_24h": {
+      "usd": 1.001,
+      "eur": 0.924442,
+      "btc": 2.415e-5
+    },
+    "low_24h": {
+      "usd": 0.998414,
+      "eur": 0.922067,
+      "btc": 1.917e-5
+    },
+    "price_change_24h": -0.000102168921173762,
+    "price_change_percentage_24h": -0.01022,
+    "price_change_percentage_7d": 0.01603,
+    "price_change_percentage_14d": 0.00293,
+    "price_change_percentage_30d": -0.00287,
+    "price_change_percentage_60d": 0.02362,
+    "price_change_percentage_200d": 0.07744,
+    "price_change_percentage_1y": 0.03825,
+    "market_cap_change_24h": 43137502,
+    "market_cap_change_percentage_24h": 1.89775,
+    "total_supply": 2316045439.985941,
+    "max_supply": null,
+    "max_supply_infinite": true,
+    "circulating_supply": 2316045439.985941,
+    "outstanding_supply": 0.0,
+    "last_updated": "2026-12-05T13:40:50.000Z"
+  }
+}

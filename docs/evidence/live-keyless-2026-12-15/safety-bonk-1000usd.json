@@ -1,0 +1,64 @@
+{
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "symbol": "BONK",
+  "name": "Bonk",
+  "grade": "SAFE",
+  "score": 94,
+  "headline": "Structure holds up at this trade size. Still verify the mint yourself.",
+  "signals": [
+    {
+      "code": "HOLDER_DATA_UNAVAILABLE",
+      "severity": "INFO",
+      "title": "Holder concentration unavailable",
+      "detail": "No holder distribution came back for this mint, so treat it as unknown.",
+      "penalty": 0
+    },
+    {
+      "code": "TURNOVER_ILLIQUID",
+      "severity": "CAUTION",
+      "title": "Almost no 24 h turnover",
+      "detail": "Daily volume is 0.168% of market cap, so exits may wait for a buyer.",
+      "penalty": 6
+    }
+  ],
+  "swapImpact": {
+    "tradeUsd": 1000,
+    "liquidityUsd": 1251688,
+    "estimatedSlippageBps": 4,
+    "tradeToLiquidityPct": 0.08,
+    "depth": "DEEP"
+  },
+  "fdvToMarketCapRatio": 1,
+  "top10HolderPct": null,
+  "tradeUsd": 1000,
+  "market": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "symbol": "BONK",
+    "name": "Bonk",
+    "priceUsd": 0.00000177142201,
+    "marketCapUsd": 155874956.679005,
+    "fullyDilutedValuationUsd": 155874956.679005,
+    "volume24hUsd": 261713.705323851,
+    "liquidityUsd": 1251688,
+    "priceChange24hPct": null,
+    "observedAt": "2026-12-15T08:47:07.664Z",
+    "liquiditySource": "pool-reserves",
+    "dataSource": "geckoterminal"
+  },
+  "spl": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "tokenProgram": "spl-token",
+    "decimals": 5,
+    "supplyRaw": "8799425311107872583",
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "permanentDelegate": null,
+    "transferFeeConfig": null,
+    "extensions": [],
+    "top10HolderPct": null,
+    "inspectedAt": "2026-12-15T08:47:05.510Z"
+  },
+  "observedAt": "2026-12-15T08:47:07.664Z",
+  "attribution": "Data by CoinGecko",
+  "attributionUrl": "https://www.coingecko.com"
+}

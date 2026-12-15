@@ -1,0 +1,74 @@
+{
+  "id": "bonk",
+  "symbol": "bonk",
+  "name": "Bonk",
+  "web_slug": "bonk",
+  "asset_platform_id": "solana",
+  "market_cap_rank": 171,
+  "last_updated": "2026-12-05T13:39:52.000Z",
+  "platforms": {
+    "solana": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 5,
+      "contract_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 1.66e-6,
+      "eur": 1.54e-6,
+      "btc": 3.9793e-11
+    },
+    "mcap_to_tvl_ratio": 32.35,
+    "fdv_to_tvl_ratio": 32.35,
+    "roi": null,
+    "market_cap": {
+      "usd": 146383395,
+      "eur": 135189750,
+      "btc": 3502
+    },
+    "market_cap_rank": 171,
+    "outstanding_token_value_usd": null,
+    "market_cap_rank_with_rehypothecated": 244,
+    "fully_diluted_valuation": {
+      "usd": 146383395,
+      "eur": 135189750,
+      "btc": 3502
+    },
+    "market_cap_fdv_ratio": 1,
+    "total_volume": {
+      "usd": 39962399,
+      "eur": 36906554,
+      "btc": 955.921
+    },
+    "high_24h": {
+      "usd": 2.02e-6,
+      "eur": 1.87e-6,
+      "btc": 4.0795e-11
+    },
+    "low_24h": {
+      "usd": 1.62e-6,
+      "eur": 1.49e-6,
+      "btc": 3.5837e-11
+    },
+    "price_change_24h": -3.64277413277e-7,
+    "price_change_percentage_24h": -17.96387,
+    "price_change_percentage_7d": -20.32326,
+    "price_change_percentage_14d": -17.53,
+    "price_change_percentage_30d": -44.39194,
+    "price_change_percentage_60d": -56.02842,
+    "price_change_percentage_200d": -72.03863,
+    "price_change_percentage_1y": -82.27918,
+    "market_cap_change_24h": -32054323.249099493,
+    "market_cap_change_percentage_24h": -17.96387,
+    "total_supply": 87994263048839.08,
+    "max_supply": 87995282867000.55,
+    "max_supply_infinite": false,
+    "circulating_supply": 87994263048837.08,
+    "outstanding_supply": null,
+    "last_updated": "2026-12-05T13:39:52.000Z"
+  }
+}

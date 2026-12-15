@@ -1,0 +1,32 @@
+# environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# secrets
+*.pem
+*.key
+*keypair*
+
+# agent session state
+.omc/
+.claude-flow/
+
+# generated reports
+reports/
+
+# native / rust artifacts
+target/
+native/build/
+*.so
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# test output
+coverage/

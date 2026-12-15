@@ -1,0 +1,94 @@
+{
+  "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "grade": "CRITICAL",
+  "score": 0,
+  "headline": "Dangerous mint permissions. Do not sign this swap without expert review.",
+  "signals": [
+    {
+      "code": "MINT_AUTHORITY_ACTIVE",
+      "severity": "CRITICAL",
+      "title": "Mint authority is still live",
+      "detail": "DRXA1H9SjZPyPCEeuAWpfwk8GqVW6dZsKFAtdfpFwApX can mint unlimited new supply whenever it likes.",
+      "penalty": 45
+    },
+    {
+      "code": "PERMANENT_DELEGATE_ACTIVE",
+      "severity": "CRITICAL",
+      "title": "Permanent delegate can move your tokens",
+      "detail": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk can transfer or burn any holder's balance, forever.",
+      "penalty": 40
+    },
+    {
+      "code": "FREEZE_AUTHORITY_ACTIVE",
+      "severity": "WARNING",
+      "title": "Freeze authority is still live",
+      "detail": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk can freeze your token account and lock you out.",
+      "penalty": 18
+    },
+    {
+      "code": "TRANSFER_FEE_ZERO",
+      "severity": "INFO",
+      "title": "Transfer-fee extension present at 0 bps",
+      "detail": "No fee today, but the issuer can raise it up to the configured cap.",
+      "penalty": 0
+    },
+    {
+      "code": "HOLDER_DATA_UNAVAILABLE",
+      "severity": "INFO",
+      "title": "Holder concentration unavailable",
+      "detail": "No holder distribution came back for this mint, so treat it as unknown.",
+      "penalty": 0
+    }
+  ],
+  "swapImpact": {
+    "tradeUsd": 1000,
+    "liquidityUsd": 13347339,
+    "estimatedSlippageBps": 0,
+    "tradeToLiquidityPct": 0.01,
+    "depth": "DEEP"
+  },
+  "fdvToMarketCapRatio": 1,
+  "top10HolderPct": null,
+  "tradeUsd": 1000,
+  "market": {
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "symbol": "PYUSD",
+    "name": "PayPal USD",
+    "priceUsd": 1,
+    "marketCapUsd": 2431046840,
+    "fullyDilutedValuationUsd": 2438498971,
+    "volume24hUsd": 107134500,
+    "liquidityUsd": 13347339,
+    "priceChange24hPct": 0.00692,
+    "observedAt": "2026-12-15T08:47:34.393Z",
+    "liquiditySource": "pool-reserves",
+    "dataSource": "coingecko"
+  },
+  "spl": {
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "tokenProgram": "token-2022",
+    "decimals": 6,
+    "supplyRaw": "670327296359922",
+    "mintAuthority": "DRXA1H9SjZPyPCEeuAWpfwk8GqVW6dZsKFAtdfpFwApX",
+    "freezeAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+    "permanentDelegate": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+    "transferFeeConfig": { "feeBps": 0, "maxFeeRaw": "0" },
+    "extensions": [
+      "mint-close-authority",
+      "permanent-delegate",
+      "transfer-fee-config",
+      "confidential-transfer-mint",
+      "confidential-transfer-fee-config",
+      "transfer-hook",
+      "metadata-pointer",
+      "token-metadata"
+    ],
+    "top10HolderPct": null,
+    "inspectedAt": "2026-12-15T08:47:32.033Z"
+  },
+  "observedAt": "2026-12-15T08:47:34.393Z",
+  "attribution": "Data by CoinGecko",
+  "attributionUrl": "https://www.coingecko.com"
+}

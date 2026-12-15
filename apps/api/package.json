@@ -1,0 +1,18 @@
+{
+  "name": "@geckopulse/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express 5 API: CoinGecko proxy, Solana RPC mint inspector, and Solana Actions safety receipts",
+  "dependencies": {
+    "@geckopulse/core": "workspace:*",
+    "@solana/web3.js": "^1.98.0",
+    "express": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/index.ts",
+    "start": "node --env-file-if-exists=../../.env dist/index.js",
+    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+    "test": "vitest run",
+    "lint": "eslint . && tsc --noEmit"
+  }
+}

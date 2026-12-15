@@ -1,0 +1,75 @@
+{
+  "id": "dexlab",
+  "symbol": "dxl",
+  "name": "Dexlab [Old]",
+  "web_slug": "dexlab-old",
+  "asset_platform_id": "solana",
+  "market_cap_rank": null,
+  "last_updated": "2026-12-05T13:42:52.000Z",
+  "platforms": {
+    "solana": "GsNzxJfFn6zQdJGeYsupJWzUAm57Ba7335mfhWvFiE9Z"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 6,
+      "contract_address": "GsNzxJfFn6zQdJGeYsupJWzUAm57Ba7335mfhWvFiE9Z",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/GsNzxJfFn6zQdJGeYsupJWzUAm57Ba7335mfhWvFiE9Z"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 0.00019488,
+      "eur": 0.00017998,
+      "btc": 4.658e-9
+    },
+    "total_value_locked": null,
+    "mcap_to_tvl_ratio": null,
+    "fdv_to_tvl_ratio": null,
+    "roi": null,
+    "market_cap": {
+      "usd": 0.0,
+      "eur": 0.0,
+      "btc": 0.0
+    },
+    "market_cap_rank": null,
+    "outstanding_token_value_usd": null,
+    "market_cap_rank_with_rehypothecated": null,
+    "fully_diluted_valuation": {
+      "usd": 194884,
+      "eur": 179982,
+      "btc": 4.658295
+    },
+    "market_cap_fdv_ratio": 0,
+    "total_volume": {
+      "usd": 108.12,
+      "eur": 99.85,
+      "btc": 0.00258433
+    },
+    "high_24h": {
+      "usd": 0.00020489,
+      "eur": 0.00018922,
+      "btc": 4.686e-9
+    },
+    "low_24h": {
+      "usd": 0.00019267,
+      "eur": 0.00017794,
+      "btc": 3.85e-9
+    },
+    "price_change_24h": -7.544606289243e-6,
+    "price_change_percentage_24h": -3.72704,
+    "price_change_percentage_7d": -4.66388,
+    "price_change_percentage_14d": -4.48408,
+    "price_change_percentage_30d": -14.72098,
+    "price_change_percentage_60d": -20.58625,
+    "price_change_percentage_200d": -47.86653,
+    "price_change_percentage_1y": -53.6085,
+    "market_cap_change_24h": null,
+    "market_cap_change_percentage_24h": null,
+    "total_supply": 1000000000.0,
+    "max_supply": null,
+    "max_supply_infinite": false,
+    "circulating_supply": 0.0,
+    "outstanding_supply": null,
+    "last_updated": "2026-12-05T13:42:52.000Z"
+  }
+}

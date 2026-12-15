@@ -1,0 +1,75 @@
+{
+  "id": "usd-coin",
+  "symbol": "usdc",
+  "name": "USDC",
+  "web_slug": "usdc",
+  "asset_platform_id": "ethereum",
+  "market_cap_rank": 4,
+  "last_updated": "2026-12-05T13:39:52.000Z",
+  "platforms": {
+    "solana": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "detail_platforms": {
+    "solana": {
+      "decimal_place": 6,
+      "contract_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 0.999597,
+      "eur": 0.923159,
+      "btc": 2.392e-5
+    },
+    "total_value_locked": null,
+    "mcap_to_tvl_ratio": null,
+    "fdv_to_tvl_ratio": null,
+    "roi": null,
+    "market_cap": {
+      "usd": 68763492749,
+      "eur": 63505285986,
+      "btc": 1645598
+    },
+    "market_cap_rank": 4,
+    "outstanding_token_value_usd": null,
+    "market_cap_rank_with_rehypothecated": 4,
+    "fully_diluted_valuation": {
+      "usd": 68785041487,
+      "eur": 63525186935,
+      "btc": 1646114
+    },
+    "market_cap_fdv_ratio": 1,
+    "total_volume": {
+      "usd": 38861912602,
+      "eur": 35890219869,
+      "btc": 930016
+    },
+    "high_24h": {
+      "usd": 1.001,
+      "eur": 0.924084,
+      "btc": 2.417e-5
+    },
+    "low_24h": {
+      "usd": 0.998903,
+      "eur": 0.922519,
+      "btc": 1.91e-5
+    },
+    "price_change_24h": 0.00036266,
+    "price_change_percentage_24h": 0.03629,
+    "price_change_percentage_7d": -0.00707,
+    "price_change_percentage_14d": 0.01885,
+    "price_change_percentage_30d": -0.01482,
+    "price_change_percentage_60d": -0.0315,
+    "price_change_percentage_200d": 0.00709,
+    "price_change_percentage_1y": -0.01102,
+    "market_cap_change_24h": 473751638,
+    "market_cap_change_percentage_24h": 0.69374,
+    "total_supply": 68812800597.77711,
+    "max_supply": null,
+    "max_supply_infinite": true,
+    "circulating_supply": 68791243163.24121,
+    "outstanding_supply": null,
+    "last_updated": "2026-12-05T13:39:52.000Z"
+  }
+}

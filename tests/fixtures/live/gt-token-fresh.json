@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "solana_4YdBx38WcqyEinBk5mnZz4c2uE45VghpduRVEiqHsu6C",
+    "type": "token",
+    "attributes": {
+      "address": "4YdBx38WcqyEinBk5mnZz4c2uE45VghpduRVEiqHsu6C",
+      "name": "BITCOIN CTO",
+      "symbol": "BTCTO",
+      "decimals": 6,
+      "image_url": null,
+      "coingecko_coin_id": null,
+      "total_supply": "1000000000000000.0",
+      "normalized_total_supply": "1000000000.0",
+      "price_usd": "0.000007968095552",
+      "fdv_usd": "7968.0955519491",
+      "total_reserve_in_usd": null,
+      "volume_usd": {
+        "h24": null
+      },
+      "market_cap_usd": null
+    },
+    "relationships": {
+      "top_pools": {
+        "data": [
+          {
+            "id": "solana_9kmi5UQQtiT1gPbJQwAu19WqJdWXE1CnKiohcrVTywVt",
+            "type": "pool"
+          }
+        ]
+      }
+    }
+  }
+}

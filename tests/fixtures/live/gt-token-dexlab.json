@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "solana_GsNzxJfFn6zQdJGeYsupJWzUAm57Ba7335mfhWvFiE9Z",
+    "type": "token",
+    "attributes": {
+      "address": "GsNzxJfFn6zQdJGeYsupJWzUAm57Ba7335mfhWvFiE9Z",
+      "name": "Dexlab",
+      "symbol": "DXL",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/17276/large/3_GradientSymbol.png?1696516830",
+      "coingecko_coin_id": "dexlab",
+      "total_supply": "999888481145176.0",
+      "normalized_total_supply": "999888481.145176",
+      "price_usd": "0.0001946406917",
+      "fdv_usd": "194618.985562632",
+      "total_reserve_in_usd": "1149.213411576541940178155246",
+      "volume_usd": {
+        "h24": "208.9077290677"
+      },
+      "market_cap_usd": "0.0"
+    },
+    "relationships": {
+      "top_pools": {
+        "data": [
+          {
+            "id": "solana_asdEJnE7osjgnSyQkSZJ3e5YezbmXuDQPiyeyiBxoUm",
+            "type": "pool"
+          },
+          {
+            "id": "solana_8HPj4GEEWmebi8mhuaZW9CSiBRbfus7TcKegqxWSXr1R",
+            "type": "pool"
+          },
+          {
+            "id": "solana_BZipqc5iV2Y8EeTsLAXkTBFbUyvNrrzyVMoDjR1kohsc",
+            "type": "pool"
+          }
+        ]
+      }
+    }
+  }
+}
